@@ -1,0 +1,43 @@
+{
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "samples": 8000000,
+  "batches": 16,
+  "seed": 2026,
+  "repeats": 3,
+  "pi": 3.1411615,
+  "absolute_error": 0.0004311535897931762,
+  "sequential_seconds": [
+    1.7801633000053698,
+    1.2700323000026401,
+    1.2201858000044012
+  ],
+  "sequential_median_s": 1.2700323000026401,
+  "ray_init_s": 6.800185400003102,
+  "warmup_s": 0.03296369999588933,
+  "ray_version": "2.61.0",
+  "cluster_resources": {
+    "GPU": 1.0,
+    "object_store_memory": 10035027148.0,
+    "memory": 23415063348.0,
+    "accelerator_type:GeForce-RTX-4070-Laptop-GPU": 1.0,
+    "CPU": 4.0,
+    "node:__internal_head__": 1.0,
+    "node:127.0.0.1": 1.0
+  },
+  "parallel_seconds": [
+    0.35502699999778997,
+    0.38000319999991916,
+    0.37203120000776835
+  ],
+  "parallel_median_s": 0.37203120000776835,
+  "speedup_warm": 3.4137790055675996,
+  "actor": {
+    "batches": 16,
+    "samples": 8000000,
+    "inside": 6282323,
+    "pi": 3.1411615
+  },
+  "actor_demo_s": 1.587430100000347,
+  "exact_batch_match": true
+}
